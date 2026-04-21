@@ -1,0 +1,3 @@
+Applying leave failed: Unknown column 'start_date' in 'field list'
+Fetching leaves failed: Unknown column 'l.start_date' in 'field list'
+Fetching leaves failed: Unknown column 'l.start_date' in 'field list'
